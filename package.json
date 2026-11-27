@@ -1,0 +1,31 @@
+{
+  "name": "salon-system",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build && node backend/node.js",
+    "dev:web": "vite",
+    "dev:api": "node --watch backend/node.js",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "start": "node backend/node.js",
+    "seed": "node backend/seed.js",
+    "cf:dev": "vite build && wrangler dev",
+    "deploy": "vite build && wrangler deploy"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongodb": "^6.15.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.9.3",
+    "vite": "^6.0.0",
+    "wrangler": "^4.20.0"
+  }
+}

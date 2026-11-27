@@ -1,0 +1,14 @@
+{
+  "name": "salon-system",
+  "main": "backend/worker.js",
+  "compatibility_date": "2025-09-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./frontend/dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  }
+  // Secrets (set once with `npx wrangler secret put NAME`):
+  //   MONGODB_URI     - MongoDB Atlas connection string
+  //   SESSION_SECRET  - long random string used to sign login sessions
+}
