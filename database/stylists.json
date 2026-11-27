@@ -1,0 +1,35 @@
+[
+  {
+    "_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "name": "Ali",
+    "phone": "70 111 222",
+    "commission_pct": {
+      "$numberInt": "40"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "name": "Hassan",
+    "phone": "71 333 444",
+    "commission_pct": {
+      "$numberInt": "35"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "name": "Omar",
+    "phone": "76 555 666",
+    "commission_pct": {
+      "$numberInt": "35"
+    },
+    "active": true
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "_id": {
+      "$oid": "6b097c645f6635726db3b554"
+    },
+    "name": "Haircut",
+    "price": {
+      "$numberInt": "1000"
+    },
+    "duration_min": {
+      "$numberInt": "30"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c645f6635726db3b555"
+    },
+    "name": "Beard trim",
+    "price": {
+      "$numberInt": "500"
+    },
+    "duration_min": {
+      "$numberInt": "15"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c645f6635726db3b556"
+    },
+    "name": "Haircut + beard",
+    "price": {
+      "$numberInt": "1300"
+    },
+    "duration_min": {
+      "$numberInt": "45"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c645f6635726db3b557"
+    },
+    "name": "Kids haircut",
+    "price": {
+      "$numberInt": "700"
+    },
+    "duration_min": {
+      "$numberInt": "20"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c645f6635726db3b558"
+    },
+    "name": "Hot towel shave",
+    "price": {
+      "$numberInt": "800"
+    },
+    "duration_min": {
+      "$numberInt": "20"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c645f6635726db3b559"
+    },
+    "name": "Hair wash",
+    "price": {
+      "$numberInt": "300"
+    },
+    "duration_min": {
+      "$numberInt": "10"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c645f6635726db3b55a"
+    },
+    "name": "Hair color",
+    "price": {
+      "$numberInt": "2000"
+    },
+    "duration_min": {
+      "$numberInt": "45"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c645f6635726db3b55b"
+    },
+    "name": "Facial",
+    "price": {
+      "$numberInt": "1500"
+    },
+    "duration_min": {
+      "$numberInt": "30"
+    },
+    "active": true
+  }
+]

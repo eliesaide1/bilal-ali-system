@@ -11,6 +11,8 @@
     "typecheck": "tsc --noEmit",
     "start": "node backend/node.js",
     "seed": "node backend/seed.js",
+    "db:export": "node backend/db-export.js",
+    "db:import": "node backend/db-import.js",
     "cf:dev": "vite build && wrangler dev",
     "deploy": "vite build && wrangler deploy"
   },

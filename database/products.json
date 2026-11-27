@@ -1,0 +1,116 @@
+[
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b55c"
+    },
+    "name": "Hair wax",
+    "price": {
+      "$numberInt": "1200"
+    },
+    "cost": {
+      "$numberInt": "600"
+    },
+    "stock": {
+      "$numberInt": "18"
+    },
+    "low_stock_at": {
+      "$numberInt": "5"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b55d"
+    },
+    "name": "Beard oil",
+    "price": {
+      "$numberInt": "1500"
+    },
+    "cost": {
+      "$numberInt": "800"
+    },
+    "stock": {
+      "$numberInt": "9"
+    },
+    "low_stock_at": {
+      "$numberInt": "4"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b55e"
+    },
+    "name": "Shampoo",
+    "price": {
+      "$numberInt": "1000"
+    },
+    "cost": {
+      "$numberInt": "550"
+    },
+    "stock": {
+      "$numberInt": "14"
+    },
+    "low_stock_at": {
+      "$numberInt": "5"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b55f"
+    },
+    "name": "Hair spray",
+    "price": {
+      "$numberInt": "900"
+    },
+    "cost": {
+      "$numberInt": "450"
+    },
+    "stock": {
+      "$numberInt": "3"
+    },
+    "low_stock_at": {
+      "$numberInt": "4"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b560"
+    },
+    "name": "Aftershave",
+    "price": {
+      "$numberInt": "1400"
+    },
+    "cost": {
+      "$numberInt": "700"
+    },
+    "stock": {
+      "$numberInt": "7"
+    },
+    "low_stock_at": {
+      "$numberInt": "3"
+    },
+    "active": true
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b561"
+    },
+    "name": "Comb",
+    "price": {
+      "$numberInt": "300"
+    },
+    "cost": {
+      "$numberInt": "100"
+    },
+    "stock": {
+      "$numberInt": "25"
+    },
+    "low_stock_at": {
+      "$numberInt": "8"
+    },
+    "active": true
+  }
+]

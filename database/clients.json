@@ -1,0 +1,82 @@
+[
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b562"
+    },
+    "name": "Sami Haddad",
+    "phone": "03 100 201",
+    "notes": "Fade, number 2 on the sides"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b563"
+    },
+    "name": "Karim Nassar",
+    "phone": "70 100 202",
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b564"
+    },
+    "name": "Rami Khoury",
+    "phone": "71 100 203",
+    "notes": "Sensitive skin, no aftershave"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b565"
+    },
+    "name": "Fadi Saad",
+    "phone": "76 100 204",
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b566"
+    },
+    "name": "Jad Mansour",
+    "phone": "78 100 205",
+    "notes": "Prefers Ali"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b567"
+    },
+    "name": "Tarek Aoun",
+    "phone": "03 100 206",
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b568"
+    },
+    "name": "Nabil Farah",
+    "phone": "70 100 207",
+    "notes": "Comes with his son"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b569"
+    },
+    "name": "Ziad Karam",
+    "phone": "71 100 208",
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b56a"
+    },
+    "name": "Marwan Issa",
+    "phone": "76 100 209",
+    "notes": ""
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b56b"
+    },
+    "name": "Elias Tannous",
+    "phone": "81 100 210",
+    "notes": "Beard only"
+  }
+]

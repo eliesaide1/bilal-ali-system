@@ -1,0 +1,4374 @@
+[
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b56c"
+    },
+    "number": {
+      "$numberInt": "1"
+    },
+    "created_at": "2026-11-13 09:30",
+    "date": "2026-11-13",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2300"
+    },
+    "discount": {
+      "$numberInt": "200"
+    },
+    "total": {
+      "$numberInt": "2100"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b56d"
+    },
+    "number": {
+      "$numberInt": "2"
+    },
+    "created_at": "2026-11-13 11:15",
+    "date": "2026-11-13",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b563"
+    },
+    "client_name": "Karim Nassar",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2000"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2000"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b56e"
+    },
+    "number": {
+      "$numberInt": "3"
+    },
+    "created_at": "2026-11-13 14:00",
+    "date": "2026-11-13",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b562"
+    },
+    "client_name": "Sami Haddad",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "500"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b56f"
+    },
+    "number": {
+      "$numberInt": "4"
+    },
+    "created_at": "2026-11-13 17:15",
+    "date": "2026-11-13",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b564"
+    },
+    "client_name": "Rami Khoury",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b561"
+        },
+        "name": "Comb",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1800"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b570"
+    },
+    "number": {
+      "$numberInt": "5"
+    },
+    "created_at": "2026-11-13 18:15",
+    "date": "2026-11-13",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b565"
+    },
+    "client_name": "Fadi Saad",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "800"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b571"
+    },
+    "number": {
+      "$numberInt": "6"
+    },
+    "created_at": "2026-11-14 10:30",
+    "date": "2026-11-14",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2000"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2000"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b572"
+    },
+    "number": {
+      "$numberInt": "7"
+    },
+    "created_at": "2026-11-14 12:00",
+    "date": "2026-11-14",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55b"
+        },
+        "name": "Facial",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "3500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "3500"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b573"
+    },
+    "number": {
+      "$numberInt": "8"
+    },
+    "created_at": "2026-11-14 13:45",
+    "date": "2026-11-14",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55b"
+        },
+        "name": "Facial",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55e"
+        },
+        "name": "Shampoo",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2500"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b574"
+    },
+    "number": {
+      "$numberInt": "9"
+    },
+    "created_at": "2026-11-14 16:15",
+    "date": "2026-11-14",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b563"
+    },
+    "client_name": "Karim Nassar",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "800"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b575"
+    },
+    "number": {
+      "$numberInt": "10"
+    },
+    "created_at": "2026-11-14 17:30",
+    "date": "2026-11-14",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b568"
+    },
+    "client_name": "Nabil Farah",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1200"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1200"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b576"
+    },
+    "number": {
+      "$numberInt": "11"
+    },
+    "created_at": "2026-11-15 09:30",
+    "date": "2026-11-15",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b562"
+    },
+    "client_name": "Sami Haddad",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1300"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b577"
+    },
+    "number": {
+      "$numberInt": "12"
+    },
+    "created_at": "2026-11-15 11:30",
+    "date": "2026-11-15",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b564"
+    },
+    "client_name": "Rami Khoury",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1000"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1000"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b578"
+    },
+    "number": {
+      "$numberInt": "13"
+    },
+    "created_at": "2026-11-15 16:45",
+    "date": "2026-11-15",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b564"
+    },
+    "client_name": "Rami Khoury",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "800"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b579"
+    },
+    "number": {
+      "$numberInt": "14"
+    },
+    "created_at": "2026-11-15 18:45",
+    "date": "2026-11-15",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b564"
+    },
+    "client_name": "Rami Khoury",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "700"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "700"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b57a"
+    },
+    "number": {
+      "$numberInt": "15"
+    },
+    "created_at": "2026-11-16 09:00",
+    "date": "2026-11-16",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b565"
+    },
+    "client_name": "Fadi Saad",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55e"
+        },
+        "name": "Shampoo",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1800"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b57b"
+    },
+    "number": {
+      "$numberInt": "16"
+    },
+    "created_at": "2026-11-16 11:00",
+    "date": "2026-11-16",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "800"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b57c"
+    },
+    "number": {
+      "$numberInt": "17"
+    },
+    "created_at": "2026-11-16 11:30",
+    "date": "2026-11-16",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55f"
+        },
+        "name": "Hair spray",
+        "unit_price": {
+          "$numberInt": "900"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1700"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1700"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b57d"
+    },
+    "number": {
+      "$numberInt": "18"
+    },
+    "created_at": "2026-11-16 12:30",
+    "date": "2026-11-16",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b567"
+    },
+    "client_name": "Tarek Aoun",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "700"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "700"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b57e"
+    },
+    "number": {
+      "$numberInt": "19"
+    },
+    "created_at": "2026-11-16 15:15",
+    "date": "2026-11-16",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b566"
+    },
+    "client_name": "Jad Mansour",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2000"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2000"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b57f"
+    },
+    "number": {
+      "$numberInt": "20"
+    },
+    "created_at": "2026-11-16 17:00",
+    "date": "2026-11-16",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b569"
+    },
+    "client_name": "Ziad Karam",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2300"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b580"
+    },
+    "number": {
+      "$numberInt": "21"
+    },
+    "created_at": "2026-11-16 18:30",
+    "date": "2026-11-16",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b564"
+    },
+    "client_name": "Rami Khoury",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b561"
+        },
+        "name": "Comb",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "600"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "600"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b581"
+    },
+    "number": {
+      "$numberInt": "22"
+    },
+    "created_at": "2026-11-17 10:00",
+    "date": "2026-11-17",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56b"
+    },
+    "client_name": "Elias Tannous",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2500"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b582"
+    },
+    "number": {
+      "$numberInt": "23"
+    },
+    "created_at": "2026-11-17 10:15",
+    "date": "2026-11-17",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b569"
+    },
+    "client_name": "Ziad Karam",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "500"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b583"
+    },
+    "number": {
+      "$numberInt": "24"
+    },
+    "created_at": "2026-11-17 11:45",
+    "date": "2026-11-17",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b566"
+    },
+    "client_name": "Jad Mansour",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "800"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b584"
+    },
+    "number": {
+      "$numberInt": "25"
+    },
+    "created_at": "2026-11-17 13:00",
+    "date": "2026-11-17",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b564"
+    },
+    "client_name": "Rami Khoury",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2500"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b585"
+    },
+    "number": {
+      "$numberInt": "26"
+    },
+    "created_at": "2026-11-17 14:45",
+    "date": "2026-11-17",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2800"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b586"
+    },
+    "number": {
+      "$numberInt": "27"
+    },
+    "created_at": "2026-11-17 15:30",
+    "date": "2026-11-17",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b566"
+    },
+    "client_name": "Jad Mansour",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b554"
+        },
+        "name": "Haircut",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55e"
+        },
+        "name": "Shampoo",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2000"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2000"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b587"
+    },
+    "number": {
+      "$numberInt": "28"
+    },
+    "created_at": "2026-11-18 09:45",
+    "date": "2026-11-18",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b565"
+    },
+    "client_name": "Fadi Saad",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1300"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b588"
+    },
+    "number": {
+      "$numberInt": "29"
+    },
+    "created_at": "2026-11-18 13:30",
+    "date": "2026-11-18",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b569"
+    },
+    "client_name": "Ziad Karam",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "500"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b589"
+    },
+    "number": {
+      "$numberInt": "30"
+    },
+    "created_at": "2026-11-18 14:15",
+    "date": "2026-11-18",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b567"
+    },
+    "client_name": "Tarek Aoun",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55e"
+        },
+        "name": "Shampoo",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1300"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b58a"
+    },
+    "number": {
+      "$numberInt": "31"
+    },
+    "created_at": "2026-11-18 15:00",
+    "date": "2026-11-18",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b568"
+    },
+    "client_name": "Nabil Farah",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b554"
+        },
+        "name": "Haircut",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55d"
+        },
+        "name": "Beard oil",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2500"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b58b"
+    },
+    "number": {
+      "$numberInt": "32"
+    },
+    "created_at": "2026-11-19 09:30",
+    "date": "2026-11-19",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56b"
+    },
+    "client_name": "Elias Tannous",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "3300"
+    },
+    "discount": {
+      "$numberInt": "200"
+    },
+    "total": {
+      "$numberInt": "3100"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b58c"
+    },
+    "number": {
+      "$numberInt": "33"
+    },
+    "created_at": "2026-11-19 12:15",
+    "date": "2026-11-19",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b569"
+    },
+    "client_name": "Ziad Karam",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b554"
+        },
+        "name": "Haircut",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1800"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b58d"
+    },
+    "number": {
+      "$numberInt": "34"
+    },
+    "created_at": "2026-11-19 12:30",
+    "date": "2026-11-19",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b569"
+    },
+    "client_name": "Ziad Karam",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1300"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b58e"
+    },
+    "number": {
+      "$numberInt": "35"
+    },
+    "created_at": "2026-11-19 14:15",
+    "date": "2026-11-19",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55c"
+        },
+        "name": "Hair wax",
+        "unit_price": {
+          "$numberInt": "1200"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1900"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1900"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b58f"
+    },
+    "number": {
+      "$numberInt": "36"
+    },
+    "created_at": "2026-11-19 16:00",
+    "date": "2026-11-19",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55c"
+        },
+        "name": "Hair wax",
+        "unit_price": {
+          "$numberInt": "1200"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2300"
+    },
+    "discount": {
+      "$numberInt": "200"
+    },
+    "total": {
+      "$numberInt": "2100"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b590"
+    },
+    "number": {
+      "$numberInt": "37"
+    },
+    "created_at": "2026-11-19 16:45",
+    "date": "2026-11-19",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b563"
+    },
+    "client_name": "Karim Nassar",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b561"
+        },
+        "name": "Comb",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1800"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b591"
+    },
+    "number": {
+      "$numberInt": "38"
+    },
+    "created_at": "2026-11-19 17:15",
+    "date": "2026-11-19",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55b"
+        },
+        "name": "Facial",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1500"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b592"
+    },
+    "number": {
+      "$numberInt": "39"
+    },
+    "created_at": "2026-11-19 18:15",
+    "date": "2026-11-19",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b565"
+    },
+    "client_name": "Fadi Saad",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55b"
+        },
+        "name": "Facial",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55f"
+        },
+        "name": "Hair spray",
+        "unit_price": {
+          "$numberInt": "900"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2400"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2400"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b593"
+    },
+    "number": {
+      "$numberInt": "40"
+    },
+    "created_at": "2026-11-20 09:15",
+    "date": "2026-11-20",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "300"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b594"
+    },
+    "number": {
+      "$numberInt": "41"
+    },
+    "created_at": "2026-11-20 10:00",
+    "date": "2026-11-20",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56a"
+    },
+    "client_name": "Marwan Issa",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1300"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b595"
+    },
+    "number": {
+      "$numberInt": "42"
+    },
+    "created_at": "2026-11-20 11:30",
+    "date": "2026-11-20",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56b"
+    },
+    "client_name": "Elias Tannous",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2000"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2000"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b596"
+    },
+    "number": {
+      "$numberInt": "43"
+    },
+    "created_at": "2026-11-20 17:00",
+    "date": "2026-11-20",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56a"
+    },
+    "client_name": "Marwan Issa",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "800"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b597"
+    },
+    "number": {
+      "$numberInt": "44"
+    },
+    "created_at": "2026-11-20 17:00",
+    "date": "2026-11-20",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b562"
+    },
+    "client_name": "Sami Haddad",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "800"
+    },
+    "discount": {
+      "$numberInt": "200"
+    },
+    "total": {
+      "$numberInt": "600"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b598"
+    },
+    "number": {
+      "$numberInt": "45"
+    },
+    "created_at": "2026-11-21 10:30",
+    "date": "2026-11-21",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b565"
+    },
+    "client_name": "Fadi Saad",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1300"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b599"
+    },
+    "number": {
+      "$numberInt": "46"
+    },
+    "created_at": "2026-11-21 13:30",
+    "date": "2026-11-21",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2000"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2000"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b59a"
+    },
+    "number": {
+      "$numberInt": "47"
+    },
+    "created_at": "2026-11-21 14:45",
+    "date": "2026-11-21",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b568"
+    },
+    "client_name": "Nabil Farah",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "700"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "700"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b59b"
+    },
+    "number": {
+      "$numberInt": "48"
+    },
+    "created_at": "2026-11-21 15:15",
+    "date": "2026-11-21",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55f"
+        },
+        "name": "Hair spray",
+        "unit_price": {
+          "$numberInt": "900"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2200"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2200"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b59c"
+    },
+    "number": {
+      "$numberInt": "49"
+    },
+    "created_at": "2026-11-21 17:00",
+    "date": "2026-11-21",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b569"
+    },
+    "client_name": "Ziad Karam",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "500"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b59d"
+    },
+    "number": {
+      "$numberInt": "50"
+    },
+    "created_at": "2026-11-21 17:30",
+    "date": "2026-11-21",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56b"
+    },
+    "client_name": "Elias Tannous",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55b"
+        },
+        "name": "Facial",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b554"
+        },
+        "name": "Haircut",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2500"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b59e"
+    },
+    "number": {
+      "$numberInt": "51"
+    },
+    "created_at": "2026-11-21 18:15",
+    "date": "2026-11-21",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56a"
+    },
+    "client_name": "Marwan Issa",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2000"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2000"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b59f"
+    },
+    "number": {
+      "$numberInt": "52"
+    },
+    "created_at": "2026-11-22 11:30",
+    "date": "2026-11-22",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b565"
+    },
+    "client_name": "Fadi Saad",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2500"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5a0"
+    },
+    "number": {
+      "$numberInt": "53"
+    },
+    "created_at": "2026-11-22 12:30",
+    "date": "2026-11-22",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b561"
+        },
+        "name": "Comb",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1000"
+    },
+    "discount": {
+      "$numberInt": "200"
+    },
+    "total": {
+      "$numberInt": "800"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5a1"
+    },
+    "number": {
+      "$numberInt": "54"
+    },
+    "created_at": "2026-11-22 13:30",
+    "date": "2026-11-22",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56a"
+    },
+    "client_name": "Marwan Issa",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "800"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5a2"
+    },
+    "number": {
+      "$numberInt": "55"
+    },
+    "created_at": "2026-11-22 15:45",
+    "date": "2026-11-22",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56a"
+    },
+    "client_name": "Marwan Issa",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b554"
+        },
+        "name": "Haircut",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1000"
+    },
+    "discount": {
+      "$numberInt": "200"
+    },
+    "total": {
+      "$numberInt": "800"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5a3"
+    },
+    "number": {
+      "$numberInt": "56"
+    },
+    "created_at": "2026-11-22 17:45",
+    "date": "2026-11-22",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b567"
+    },
+    "client_name": "Tarek Aoun",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55b"
+        },
+        "name": "Facial",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2300"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5a4"
+    },
+    "number": {
+      "$numberInt": "57"
+    },
+    "created_at": "2026-11-23 12:00",
+    "date": "2026-11-23",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b567"
+    },
+    "client_name": "Tarek Aoun",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b554"
+        },
+        "name": "Haircut",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55d"
+        },
+        "name": "Beard oil",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "4500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "4500"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5a5"
+    },
+    "number": {
+      "$numberInt": "58"
+    },
+    "created_at": "2026-11-23 12:30",
+    "date": "2026-11-23",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1000"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1000"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5a6"
+    },
+    "number": {
+      "$numberInt": "59"
+    },
+    "created_at": "2026-11-23 14:15",
+    "date": "2026-11-23",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b569"
+    },
+    "client_name": "Ziad Karam",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1300"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5a7"
+    },
+    "number": {
+      "$numberInt": "60"
+    },
+    "created_at": "2026-11-23 15:30",
+    "date": "2026-11-23",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1300"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5a8"
+    },
+    "number": {
+      "$numberInt": "61"
+    },
+    "created_at": "2026-11-23 16:15",
+    "date": "2026-11-23",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b565"
+    },
+    "client_name": "Fadi Saad",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "500"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5a9"
+    },
+    "number": {
+      "$numberInt": "62"
+    },
+    "created_at": "2026-11-23 17:15",
+    "date": "2026-11-23",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56a"
+    },
+    "client_name": "Marwan Issa",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1100"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1100"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5aa"
+    },
+    "number": {
+      "$numberInt": "63"
+    },
+    "created_at": "2026-11-24 10:30",
+    "date": "2026-11-24",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b564"
+    },
+    "client_name": "Rami Khoury",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55d"
+        },
+        "name": "Beard oil",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2800"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2800"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5ab"
+    },
+    "number": {
+      "$numberInt": "64"
+    },
+    "created_at": "2026-11-24 12:45",
+    "date": "2026-11-24",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b566"
+    },
+    "client_name": "Jad Mansour",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55d"
+        },
+        "name": "Beard oil",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1800"
+    },
+    "discount": {
+      "$numberInt": "200"
+    },
+    "total": {
+      "$numberInt": "1600"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5ac"
+    },
+    "number": {
+      "$numberInt": "65"
+    },
+    "created_at": "2026-11-24 14:00",
+    "date": "2026-11-24",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "300"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5ad"
+    },
+    "number": {
+      "$numberInt": "66"
+    },
+    "created_at": "2026-11-24 17:00",
+    "date": "2026-11-24",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "300"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5ae"
+    },
+    "number": {
+      "$numberInt": "67"
+    },
+    "created_at": "2026-11-24 17:45",
+    "date": "2026-11-24",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b563"
+    },
+    "client_name": "Karim Nassar",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2300"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5af"
+    },
+    "number": {
+      "$numberInt": "68"
+    },
+    "created_at": "2026-11-25 10:45",
+    "date": "2026-11-25",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56a"
+    },
+    "client_name": "Marwan Issa",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55c"
+        },
+        "name": "Hair wax",
+        "unit_price": {
+          "$numberInt": "1200"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "3300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "3300"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5b0"
+    },
+    "number": {
+      "$numberInt": "69"
+    },
+    "created_at": "2026-11-25 11:45",
+    "date": "2026-11-25",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b569"
+    },
+    "client_name": "Ziad Karam",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "500"
+    },
+    "discount": {
+      "$numberInt": "200"
+    },
+    "total": {
+      "$numberInt": "300"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5b1"
+    },
+    "number": {
+      "$numberInt": "70"
+    },
+    "created_at": "2026-11-25 12:30",
+    "date": "2026-11-25",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b563"
+    },
+    "client_name": "Karim Nassar",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1000"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1000"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5b2"
+    },
+    "number": {
+      "$numberInt": "71"
+    },
+    "created_at": "2026-11-25 12:30",
+    "date": "2026-11-25",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b566"
+    },
+    "client_name": "Jad Mansour",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55c"
+        },
+        "name": "Hair wax",
+        "unit_price": {
+          "$numberInt": "1200"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1700"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1700"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5b3"
+    },
+    "number": {
+      "$numberInt": "72"
+    },
+    "created_at": "2026-11-25 13:30",
+    "date": "2026-11-25",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b562"
+    },
+    "client_name": "Sami Haddad",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "2300"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "2300"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5b4"
+    },
+    "number": {
+      "$numberInt": "73"
+    },
+    "created_at": "2026-11-25 16:15",
+    "date": "2026-11-25",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b562"
+    },
+    "client_name": "Sami Haddad",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55b"
+        },
+        "name": "Facial",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1500"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5b5"
+    },
+    "number": {
+      "$numberInt": "74"
+    },
+    "created_at": "2026-11-25 17:30",
+    "date": "2026-11-25",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b566"
+    },
+    "client_name": "Jad Mansour",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55b"
+        },
+        "name": "Facial",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55d"
+        },
+        "name": "Beard oil",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "3500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "3500"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5b6"
+    },
+    "number": {
+      "$numberInt": "75"
+    },
+    "created_at": "2026-11-25 18:15",
+    "date": "2026-11-25",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b560"
+        },
+        "name": "Aftershave",
+        "unit_price": {
+          "$numberInt": "1400"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "3700"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "3700"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5b7"
+    },
+    "number": {
+      "$numberInt": "76"
+    },
+    "created_at": "2026-11-26 11:30",
+    "date": "2026-11-26",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b569"
+    },
+    "client_name": "Ziad Karam",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b557"
+        },
+        "name": "Kids haircut",
+        "unit_price": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b560"
+        },
+        "name": "Aftershave",
+        "unit_price": {
+          "$numberInt": "1400"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "3400"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "3400"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5b8"
+    },
+    "number": {
+      "$numberInt": "77"
+    },
+    "created_at": "2026-11-26 12:15",
+    "date": "2026-11-26",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "stylist_name": "Omar",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b554"
+        },
+        "name": "Haircut",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1000"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1000"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5b9"
+    },
+    "number": {
+      "$numberInt": "78"
+    },
+    "created_at": "2026-11-26 13:30",
+    "date": "2026-11-26",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b559"
+        },
+        "name": "Hair wash",
+        "unit_price": {
+          "$numberInt": "300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1600"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1600"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5ba"
+    },
+    "number": {
+      "$numberInt": "79"
+    },
+    "created_at": "2026-11-26 14:15",
+    "date": "2026-11-26",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b554"
+        },
+        "name": "Haircut",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "1500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "1500"
+    },
+    "payment_method": "card",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5bb"
+    },
+    "number": {
+      "$numberInt": "80"
+    },
+    "created_at": "2026-11-26 17:30",
+    "date": "2026-11-26",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b569"
+    },
+    "client_name": "Ziad Karam",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b555"
+        },
+        "name": "Beard trim",
+        "unit_price": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "500"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "500"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5bc"
+    },
+    "number": {
+      "$numberInt": "81"
+    },
+    "created_at": "2026-11-26 18:00",
+    "date": "2026-11-26",
+    "client_id": null,
+    "client_name": "Walk-in",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "stylist_name": "Ali",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b55a"
+        },
+        "name": "Hair color",
+        "unit_price": {
+          "$numberInt": "2000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b554"
+        },
+        "name": "Haircut",
+        "unit_price": {
+          "$numberInt": "1000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "3000"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "3000"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5bd"
+    },
+    "number": {
+      "$numberInt": "82"
+    },
+    "created_at": "2026-11-26 18:30",
+    "date": "2026-11-26",
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b566"
+    },
+    "client_name": "Jad Mansour",
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "stylist_name": "Hassan",
+    "reservation_id": null,
+    "items": [
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b558"
+        },
+        "name": "Hot towel shave",
+        "unit_price": {
+          "$numberInt": "800"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "service",
+        "ref_id": {
+          "$oid": "6b097c645f6635726db3b556"
+        },
+        "name": "Haircut + beard",
+        "unit_price": {
+          "$numberInt": "1300"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      },
+      {
+        "kind": "product",
+        "ref_id": {
+          "$oid": "6b097c655f6635726db3b55d"
+        },
+        "name": "Beard oil",
+        "unit_price": {
+          "$numberInt": "1500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        }
+      }
+    ],
+    "subtotal": {
+      "$numberInt": "3600"
+    },
+    "discount": {
+      "$numberInt": "0"
+    },
+    "total": {
+      "$numberInt": "3600"
+    },
+    "payment_method": "cash",
+    "cashier": "Sample data"
+  }
+]

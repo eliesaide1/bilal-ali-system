@@ -1,0 +1,273 @@
+[
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5be"
+    },
+    "date": "2026-11-27",
+    "time": "10:00",
+    "duration_min": {
+      "$numberInt": "45"
+    },
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b562"
+    },
+    "service_ids": [
+      {
+        "$oid": "6b097c645f6635726db3b556"
+      }
+    ],
+    "notes": "",
+    "status": "booked",
+    "sale_id": null
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5bf"
+    },
+    "date": "2026-11-27",
+    "time": "11:00",
+    "duration_min": {
+      "$numberInt": "30"
+    },
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b566"
+    },
+    "service_ids": [
+      {
+        "$oid": "6b097c645f6635726db3b554"
+      }
+    ],
+    "notes": "",
+    "status": "booked",
+    "sale_id": null
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5c0"
+    },
+    "date": "2026-11-27",
+    "time": "14:30",
+    "duration_min": {
+      "$numberInt": "45"
+    },
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b564"
+    },
+    "service_ids": [
+      {
+        "$oid": "6b097c645f6635726db3b554"
+      },
+      {
+        "$oid": "6b097c645f6635726db3b555"
+      }
+    ],
+    "notes": "",
+    "status": "booked",
+    "sale_id": null
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5c1"
+    },
+    "date": "2026-11-27",
+    "time": "10:30",
+    "duration_min": {
+      "$numberInt": "50"
+    },
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b568"
+    },
+    "service_ids": [
+      {
+        "$oid": "6b097c645f6635726db3b554"
+      },
+      {
+        "$oid": "6b097c645f6635726db3b557"
+      }
+    ],
+    "notes": "Father and son",
+    "status": "booked",
+    "sale_id": null
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5c2"
+    },
+    "date": "2026-11-27",
+    "time": "12:00",
+    "duration_min": {
+      "$numberInt": "20"
+    },
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "client_id": null,
+    "service_ids": [
+      {
+        "$oid": "6b097c645f6635726db3b558"
+      }
+    ],
+    "notes": "",
+    "status": "booked",
+    "sale_id": null
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5c3"
+    },
+    "date": "2026-11-27",
+    "time": "16:00",
+    "duration_min": {
+      "$numberInt": "15"
+    },
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56b"
+    },
+    "service_ids": [
+      {
+        "$oid": "6b097c645f6635726db3b555"
+      }
+    ],
+    "notes": "",
+    "status": "booked",
+    "sale_id": null
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5c4"
+    },
+    "date": "2026-11-27",
+    "time": "11:30",
+    "duration_min": {
+      "$numberInt": "45"
+    },
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b563"
+    },
+    "service_ids": [
+      {
+        "$oid": "6b097c645f6635726db3b55a"
+      }
+    ],
+    "notes": "",
+    "status": "booked",
+    "sale_id": null
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5c5"
+    },
+    "date": "2026-11-27",
+    "time": "15:00",
+    "duration_min": {
+      "$numberInt": "30"
+    },
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b569"
+    },
+    "service_ids": [
+      {
+        "$oid": "6b097c645f6635726db3b554"
+      }
+    ],
+    "notes": "",
+    "status": "booked",
+    "sale_id": null
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5c6"
+    },
+    "date": "2026-11-28",
+    "time": "10:00",
+    "duration_min": {
+      "$numberInt": "30"
+    },
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b551"
+    },
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b567"
+    },
+    "service_ids": [
+      {
+        "$oid": "6b097c645f6635726db3b554"
+      }
+    ],
+    "notes": "",
+    "status": "booked",
+    "sale_id": null
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5c7"
+    },
+    "date": "2026-11-28",
+    "time": "11:00",
+    "duration_min": {
+      "$numberInt": "45"
+    },
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b552"
+    },
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b565"
+    },
+    "service_ids": [
+      {
+        "$oid": "6b097c645f6635726db3b556"
+      }
+    ],
+    "notes": "",
+    "status": "booked",
+    "sale_id": null
+  },
+  {
+    "_id": {
+      "$oid": "6b097c655f6635726db3b5c8"
+    },
+    "date": "2026-11-28",
+    "time": "13:00",
+    "duration_min": {
+      "$numberInt": "45"
+    },
+    "stylist_id": {
+      "$oid": "6b097c645f6635726db3b553"
+    },
+    "client_id": {
+      "$oid": "6b097c655f6635726db3b56a"
+    },
+    "service_ids": [
+      {
+        "$oid": "6b097c645f6635726db3b554"
+      },
+      {
+        "$oid": "6b097c645f6635726db3b555"
+      }
+    ],
+    "notes": "",
+    "status": "booked",
+    "sale_id": null
+  }
+]

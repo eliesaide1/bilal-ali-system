@@ -14,6 +14,21 @@ npm run dev
 
 Open http://localhost:4310. The first visit asks you to create the owner account.
 
+### The database in this repo
+
+The `database/` folder holds a copy of the data (one JSON file per collection). On a new PC, after `npm install`
+and creating `.env`:
+
+```
+npm run db:import
+```
+
+This loads it into the MongoDB named in `.env`. It refuses if that database already has data;
+`npm run db:import -- --force` replaces the data instead. To refresh the copy in the repo after changes, run
+`npm run db:export` and commit the `database/` folder.
+
+User accounts are not included (they hold password hashes), so the first visit on a new PC creates the owner account.
+
 `npm run seed` fills an empty database with sample stylists, services, products, clients, reservations and sales.
 
 The interface is in English and Arabic; the switch is in the header and on the login screen. Texts live in
