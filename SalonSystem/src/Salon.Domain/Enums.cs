@@ -26,3 +26,9 @@ public enum ItemKind
     Service,
     Product,
 }
+
+public enum FeedbackKind
+{
+    Feedback,
+    Complaint,
+}

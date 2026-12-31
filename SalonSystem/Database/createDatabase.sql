@@ -243,6 +243,41 @@ END
 GO
 
 /* ---------------------------------------------------------------------
+   Feedback: notes and complaints clients send from the feedback page of
+   the website (the QR code on the counter). The API collects them from
+   the website; the admin reads them in the program.
+   --------------------------------------------------------------------- */
+IF OBJECT_ID(N'dbo.Feedback', N'U') IS NULL
+BEGIN
+    CREATE TABLE dbo.Feedback
+    (
+        Id          INT IDENTITY(1,1) NOT NULL CONSTRAINT PK_Feedback PRIMARY KEY CLUSTERED,
+        RemoteId    NVARCHAR(64)   NOT NULL,   -- the id the website gave the message
+        Kind        NVARCHAR(20)   NOT NULL CONSTRAINT CK_Feedback_Kind CHECK (Kind IN (N'Feedback', N'Complaint')),
+        FirstName   NVARCHAR(60)   NOT NULL,
+        LastName    NVARCHAR(60)   NOT NULL,
+        Phone       NVARCHAR(20)   NOT NULL,
+        Message     NVARCHAR(2000) NOT NULL,
+        Language    NVARCHAR(5)    NOT NULL CONSTRAINT DF_Feedback_Language DEFAULT (N'en'),
+        SubmittedAt DATETIME2(0)   NOT NULL,   -- when the client sent it (salon time)
+        ReceivedAt  DATETIME2(0)   NOT NULL CONSTRAINT DF_Feedback_ReceivedAt DEFAULT (SYSDATETIME()),
+        IsRead      BIT            NOT NULL CONSTRAINT DF_Feedback_IsRead DEFAULT (0),
+        ReadAt      DATETIME2(0)   NULL,
+        ReadByName  NVARCHAR(80)   NULL
+    );
+
+    -- A message collected twice from the website is stored once.
+    CREATE UNIQUE NONCLUSTERED INDEX UX_Feedback_RemoteId ON dbo.Feedback (RemoteId);
+
+    -- The list: newest first.
+    CREATE NONCLUSTERED INDEX IX_Feedback_SubmittedAt ON dbo.Feedback (SubmittedAt DESC, Id DESC);
+
+    -- The unread counter in the side bar and the "unread only" filter. Small: it only holds the unread rows.
+    CREATE NONCLUSTERED INDEX IX_Feedback_Unread ON dbo.Feedback (SubmittedAt DESC, Id DESC) WHERE IsRead = 0;
+END
+GO
+
+/* ---------------------------------------------------------------------
    AuditLogs: who changed what. One row per inserted, updated or deleted
    record (with the values before and after) and per login event.
    --------------------------------------------------------------------- */

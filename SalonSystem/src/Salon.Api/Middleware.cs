@@ -56,7 +56,11 @@ public partial class RequestLoggingMiddleware(RequestDelegate next, IServiceScop
 
             // The log pages would otherwise store copies of the log inside the log.
             if (context.Request.Path.StartsWithSegments("/api/logs") && context.Response.StatusCode < 400) responseBody = "[log listing omitted]";
-            await SaveAsync(context, traceId, (int)timer.ElapsedMilliseconds, requestBody, responseBody);
+
+            // The program asks "any new feedback?" once a minute for as long as an admin has it open.
+            // Those answers are not kept: they would bury every real call in the log. A failed one is kept.
+            bool heartbeat = HttpMethods.IsGet(context.Request.Method) && context.Request.Path.Equals("/api/feedback/summary") && context.Response.StatusCode < 400;
+            if (!heartbeat) await SaveAsync(context, traceId, (int)timer.ElapsedMilliseconds, requestBody, responseBody);
         }
     }
 

@@ -25,6 +25,9 @@
         <DataTemplate DataType="{x:Type vm:ReportsViewModel}">
             <v:ReportsView />
         </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:FeedbackViewModel}">
+            <v:FeedbackView />
+        </DataTemplate>
         <DataTemplate DataType="{x:Type vm:LogsViewModel}">
             <v:LogsView />
         </DataTemplate>
@@ -32,10 +35,15 @@
         <DataTemplate x:Key="NavTemplate" DataType="{x:Type vm:NavItem}">
             <RadioButton Style="{StaticResource NavButton}" GroupName="Navigation" IsChecked="{Binding IsSelected, Mode=TwoWay}"
                          AutomationProperties.Name="{Binding Label}">
-                <StackPanel Orientation="Horizontal">
-                    <TextBlock Text="{Binding Icon}" FontFamily="{StaticResource IconFont}" FontSize="16" VerticalAlignment="Center" Width="30" />
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Left" Text="{Binding Icon}" FontFamily="{StaticResource IconFont}" FontSize="16" VerticalAlignment="Center" Width="30" />
+                    <!-- How many are waiting (unread feedback) -->
+                    <Border DockPanel.Dock="Right" Background="{StaticResource Danger}" CornerRadius="9" MinWidth="18" Height="18" Padding="5,0" VerticalAlignment="Center"
+                            Visibility="{Binding Badge, Converter={StaticResource HasValueToVis}}">
+                        <TextBlock Text="{Binding Badge}" Foreground="White" FontSize="11" FontWeight="SemiBold" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                    </Border>
                     <TextBlock Text="{Binding Label}" VerticalAlignment="Center" />
-                </StackPanel>
+                </DockPanel>
             </RadioButton>
         </DataTemplate>
     </Window.Resources>

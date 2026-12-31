@@ -22,6 +22,7 @@ public class AppDbContext(DbContextOptions<AppDbContext> options, ICurrentUser c
     public DbSet<Client> Clients => Set<Client>();
     public DbSet<Reservation> Reservations => Set<Reservation>();
     public DbSet<Sale> Sales => Set<Sale>();
+    public DbSet<Feedback> Feedback => Set<Feedback>();
     public DbSet<AuditLog> AuditLogs => Set<AuditLog>();
     public DbSet<ApiRequestLog> ApiRequestLogs => Set<ApiRequestLog>();
 
@@ -87,6 +88,12 @@ public class AppDbContext(DbContextOptions<AppDbContext> options, ICurrentUser c
             e.ToTable("SaleItems");
             e.Property(i => i.Kind).HasConversion<string>().HasMaxLength(20);
             e.Property(i => i.UnitPrice).HasPrecision(18, 2);
+        });
+
+        model.Entity<Feedback>(e =>
+        {
+            e.ToTable("Feedback");
+            e.Property(f => f.Kind).HasConversion<string>().HasMaxLength(20);
         });
 
         model.Entity<AuditLog>().ToTable("AuditLogs");

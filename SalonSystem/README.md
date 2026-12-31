@@ -1,8 +1,8 @@
 # Salon System (Windows, .NET 10, SQL Server)
 
 A Windows desktop program (`SalonSystem.exe`) for a salon: reservations, checkout with receipts,
-clients, stylists, services, products with stock, daily and monthly money reports, users, and a
-full activity log. English and Arabic.
+clients, stylists, services, products with stock, daily and monthly money reports, users, feedback
+and complaints sent from the website, and a full activity log. English and Arabic.
 
 ## Projects
 
@@ -56,6 +56,7 @@ when you close the program.
 | `Database:CompatibilityLevel` | `0` for SQL Server 2019 or newer. For an older server set its level: `120` for 2014, `130` for 2016, `140` for 2017. |
 | `Urls` | The address the API listens on. |
 | `Jwt:Key` | Leave empty: a secret is generated once in `Api\App_Data\jwt.key`. |
+| `Feedback:Url`, `Feedback:Key`, `Feedback:PollSeconds` | The website the feedback is collected from. See "Feedback from the website". |
 | `RequestLog:MaxBodyLength` | Longest request/response body kept in the log (characters). |
 
 ### More than one PC
@@ -77,11 +78,34 @@ the internet without HTTPS in front of it.
 
 | Role | Can do |
 |---|---|
-| Admin | Everything: the daily and monthly reports, users, the activity log, changing stylists, services, products and prices. |
-| Staff (cashier) | Reservations, checkout, clients. Can look at the stylists, services and products lists but not change them, and never sees costs, commissions, reports or logs. |
+| Admin | Everything: the daily and monthly reports, feedback and complaints, users, the activity log, changing stylists, services, products and prices. |
+| Staff (cashier) | Reservations, checkout, clients. Can look at the stylists, services and products lists but not change them, and never sees costs, commissions, reports, feedback or logs. |
 
 The rules are enforced by the API, not only hidden in the screens. Five wrong passwords lock a
 user for 15 minutes. Disabling a user or changing a password ends that user's sessions at once.
+
+## Feedback from the website
+
+A client scans the "Your feedback" QR code on the counter, which opens
+`https://bilalalisalon.com/feedback`. The form needs a first name, a last name, a phone number and
+a message; without all four nothing is sent. What they send appears on the admin's **Feedback**
+page, with a counter in the side bar and a notice when something arrives. Staff do not see it.
+
+How it travels: the website keeps the message; the API on the salon's PC asks the website every
+`PollSeconds` seconds, saves what is waiting in the `Feedback` table, and tells the website to
+delete its copy. So the PC only needs ordinary internet access: nothing on it is opened to the
+internet. A message sent while the PC is off waits on the website (for up to 90 days) and arrives
+when the program is started again.
+
+To connect the two, the website and the API must hold the same secret key:
+
+1. Make a key: `powershell -c "[Convert]::ToBase64String([Security.Cryptography.RandomNumberGenerator]::GetBytes(32))"`
+2. Website: Cloudflare dashboard > Workers & Pages > `bilalalisalon` > Settings >
+   Variables and Secrets > add a **Secret** named `FEEDBACK_KEY` with that key.
+3. Salon PC: put the same key in `Api\appsettings.json` under `Feedback:Key`, and restart the program.
+
+The Feedback page says under its title whether the website is connected, and why not if it is not.
+The key is a password: do not commit it to git.
 
 ## Logging
 
@@ -90,6 +114,8 @@ Both logs are tables in the database, and the admin reads them on the Activity l
 - `ApiRequestLogs`: one row for every call to the API: time, user, method, path, query, status,
   **execution time in ms**, **request body**, **response body**, IP and a trace id.
   Passwords and tokens are stored as `***`. Each response also carries `X-Execution-Time-Ms`.
+  One call is left out: the "any new feedback?" question the program asks every half minute while
+  an admin has it open (`GET /api/feedback/summary`). It is kept only when it fails.
 - `AuditLogs`: one row for every insert, update and delete, with the old and the new values as
   JSON, who did it and when, plus logins, failed logins and lockouts. The trace id links a change
   to the API call that caused it.

@@ -195,3 +195,40 @@ public class ApiRequestLog
     public string? ResponseBody { get; set; }
     public string IpAddress { get; set; } = "";
 }
+
+/// <summary>
+/// A note or a complaint a client sent from the feedback page of the website (the QR code on the counter).
+/// The API collects them from the website; the admin reads them in the program.
+/// </summary>
+public class Feedback
+{
+    public int Id { get; set; }
+
+    /// <summary>The id the website gave the message. Unique, so a message collected twice is stored once.</summary>
+    public string RemoteId { get; set; } = "";
+    public FeedbackKind Kind { get; set; }
+    public string FirstName { get; set; } = "";
+    public string LastName { get; set; } = "";
+    public string Phone { get; set; } = "";
+    public string Message { get; set; } = "";
+
+    /// <summary>The language the client used on the website: "en" or "ar".</summary>
+    public string Language { get; set; } = "en";
+
+    /// <summary>When the client sent it, in the salon's local time.</summary>
+    public DateTime SubmittedAt { get; set; }
+
+    /// <summary>When it arrived in this database.</summary>
+    public DateTime ReceivedAt { get; set; }
+    public bool IsRead { get; set; }
+    public DateTime? ReadAt { get; set; }
+    public string? ReadByName { get; set; }
+
+    public void MarkRead(bool read, DateTime now, string userName)
+    {
+        if (IsRead == read) return;
+        IsRead = read;
+        ReadAt = read ? now : null;
+        ReadByName = read ? userName : null;
+    }
+}

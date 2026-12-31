@@ -37,6 +37,7 @@ public static class Messages
         ["SelfDemote"] = ("You cannot disable or demote your own account", "لا يمكنك تعطيل حسابك أو تغيير دوره"),
         ["UserNotFound"] = ("User not found", "المستخدم غير موجود"),
         ["StaleData"] = ("This record was just changed by someone else. Reload and try again.", "تم تعديل هذا السجل للتو من مستخدم آخر. أعد التحميل وحاول مرة أخرى."),
+        ["FeedbackNotFound"] = ("This message no longer exists", "هذه الرسالة لم تعد موجودة"),
         ["InvalidDate"] = ("Invalid date", "تاريخ غير صالح"),
         ["InvalidRequest"] = ("The request is not valid", "الطلب غير صالح"),
         ["ServerError"] = ("Something went wrong on the server", "حدث خطأ في الخادم"),

@@ -11,7 +11,7 @@ public static class DependencyInjection
     /// 0 lets Entity Framework assume a current SQL Server. For an old server set its level
     /// (120 = SQL Server 2014, 130 = 2016...), so only SQL that the server understands is generated.
     /// </param>
-    public static IServiceCollection AddInfrastructure(this IServiceCollection services, string connectionString, JwtSettings jwt, int compatibilityLevel = 0)
+    public static IServiceCollection AddInfrastructure(this IServiceCollection services, string connectionString, JwtSettings jwt, FeedbackSettings feedback, int compatibilityLevel = 0)
     {
         services.AddDbContext<AppDbContext>(options => options.UseSqlServer(connectionString, sql =>
         {
@@ -22,6 +22,8 @@ public static class DependencyInjection
         services.AddSingleton<ITokenService, JwtTokenService>();
         services.AddSingleton<IPasswordHasher, PasswordHasher>();
         services.AddSingleton<IClock, SystemClock>();
+        services.AddSingleton(feedback);
+        services.AddSingleton<IFeedbackInbox, WebsiteFeedbackInbox>();
         return services;
     }
 }

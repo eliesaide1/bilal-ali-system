@@ -13,6 +13,7 @@ public interface IAppDbContext
     DbSet<Client> Clients { get; }
     DbSet<Reservation> Reservations { get; }
     DbSet<Sale> Sales { get; }
+    DbSet<Feedback> Feedback { get; }
     DbSet<AuditLog> AuditLogs { get; }
     DbSet<ApiRequestLog> ApiRequestLogs { get; }
 
@@ -68,4 +69,26 @@ public static class CurrentUserExtensions
     }
 
     public static int RequireUserId(this ICurrentUser user) => user.UserId ?? throw AppException.Unauthorized("PleaseLogin");
+}
+
+// ---------- feedback from the website ----------
+
+/// <summary>One message as the website hands it over. Nothing in it is trusted yet.</summary>
+public record IncomingFeedback(string? Id, string? Kind, string? FirstName, string? LastName, string? Phone, string? Message, string? Language, DateTimeOffset? SubmittedAt);
+
+/// <param name="Changed">False when nothing arrived since the marker that was sent.</param>
+/// <param name="Marker">Changes with every message the website receives.</param>
+/// <param name="More">True when more messages are waiting than fit in one batch.</param>
+public record FeedbackBatch(bool Changed, string Marker, List<IncomingFeedback> Items, bool More);
+
+/// <summary>The place on the website where feedback waits to be collected. Implemented by the Infrastructure layer.</summary>
+public interface IFeedbackInbox
+{
+    /// <summary>False until the website address and key are filled in (appsettings.json, section Feedback).</summary>
+    bool IsConfigured { get; }
+
+    Task<FeedbackBatch> FetchAsync(string since, CancellationToken ct);
+
+    /// <summary>Tells the website these messages are saved here, so it can delete its copies.</summary>
+    Task AcknowledgeAsync(IReadOnlyCollection<string> ids, CancellationToken ct);
 }

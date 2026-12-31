@@ -28,7 +28,11 @@ var jwt = new JwtSettings
 };
 
 builder.Services.AddApplication();
-builder.Services.AddInfrastructure(connectionString, jwt, builder.Configuration.GetValue("Database:CompatibilityLevel", 0));
+// Where the notes and complaints from the website's feedback page are collected from.
+var feedback = builder.Configuration.GetSection("Feedback").Get<FeedbackSettings>() ?? new FeedbackSettings();
+
+builder.Services.AddInfrastructure(connectionString, jwt, feedback, builder.Configuration.GetValue("Database:CompatibilityLevel", 0));
+builder.Services.AddHostedService<FeedbackSyncWorker>();
 builder.Services.AddHttpContextAccessor();
 builder.Services.AddScoped<ICurrentUser, HttpCurrentUser>();
 

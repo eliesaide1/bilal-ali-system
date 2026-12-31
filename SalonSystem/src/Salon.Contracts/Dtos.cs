@@ -224,4 +224,41 @@ public class ApiRequestLogDto
     public string IpAddress { get; set; } = "";
 }
 
+// ---------- feedback from the website (admin) ----------
+
+public class FeedbackDto
+{
+    public int Id { get; set; }
+    public FeedbackKind Kind { get; set; }
+    public string FirstName { get; set; } = "";
+    public string LastName { get; set; } = "";
+    public string Phone { get; set; } = "";
+    public string Message { get; set; } = "";
+    public string Language { get; set; } = "en";
+    public DateTime SubmittedAt { get; set; }
+    public bool IsRead { get; set; }
+    public DateTime? ReadAt { get; set; }
+    public string? ReadByName { get; set; }
+}
+
+/// <summary>What the side bar needs: how many are unread, and whether the link to the website works.</summary>
+public class FeedbackSummaryDto
+{
+    public int Unread { get; set; }
+
+    /// <summary>Id of the newest message, 0 when there is none. Grows when something new arrives.</summary>
+    public int NewestId { get; set; }
+    public string NewestName { get; set; } = "";
+    public FeedbackKind NewestKind { get; set; }
+
+    /// <summary>False until the website address and key are set in the API's appsettings.json.</summary>
+    public bool Connected { get; set; }
+    public DateTime? LastCheckedAt { get; set; }
+
+    /// <summary>Why the last check of the website failed; null when it worked.</summary>
+    public string? LastError { get; set; }
+}
+
+public record SetFeedbackReadRequest(bool IsRead);
+
 public record ErrorResponse(string Error, string TraceId);

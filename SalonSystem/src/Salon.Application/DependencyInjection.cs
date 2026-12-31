@@ -14,6 +14,8 @@ public static class DependencyInjection
         services.AddScoped<SalesService>();
         services.AddScoped<ReportsService>();
         services.AddScoped<LogsService>();
+        services.AddScoped<FeedbackService>();
+        services.AddSingleton<FeedbackSyncState>();
         return services;
     }
 }
