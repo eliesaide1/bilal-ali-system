@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Salon.Api</AssemblyName>
+    <RootNamespace>Salon.Api</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.*" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Settings of the developer's own machine: used when running from source, never shipped. -->
+    <Content Update="appsettings.Local.json" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Salon.Application\Salon.Application.csproj" />
+    <ProjectReference Include="..\Salon.Infrastructure\Salon.Infrastructure.csproj" />
+    <ProjectReference Include="..\Salon.Contracts\Salon.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>

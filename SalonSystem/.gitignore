@@ -1,0 +1,9 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+
+# Settings of one machine, and the generated secret that signs login tokens.
+appsettings.Local.json
+App_Data/

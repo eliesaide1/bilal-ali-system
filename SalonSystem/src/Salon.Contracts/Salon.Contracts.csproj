@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The request and response shapes of the API. Shared by the API and the desktop app,
+       so both sides always agree on them. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Salon.Domain\Salon.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
