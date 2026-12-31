@@ -11,6 +11,8 @@ Result (in .\publish):
     Api\Salon.Api.exe        <- the API; SalonSystem.exe starts it by itself when it is not running
     Api\appsettings.json     <- the SQL Server connection string
     Database\createDatabase.sql
+    Doc\Users.md             <- how the admin and the cashier accounts are created
+    README.md                <- deploy steps and settings
 
 If a feedback.key file is next to this script, its content is written into Api\appsettings.json
 (Feedback:Key), so the published folder contains that secret.
@@ -31,6 +33,8 @@ dotnet publish (Join-Path $PSScriptRoot 'src\Salon.Api') -c Release -r win-x64 -
 if ($LASTEXITCODE -ne 0) { throw 'Publishing the API failed.' }
 
 Copy-Item (Join-Path $PSScriptRoot 'Database') (Join-Path $Output 'Database') -Recurse
+Copy-Item (Join-Path $PSScriptRoot 'Doc') (Join-Path $Output 'Doc') -Recurse
+Copy-Item (Join-Path $PSScriptRoot 'README.md') $Output
 
 # The key that lets the API collect feedback from the website (the same value as the website's
 # FEEDBACK_KEY secret). It lives in feedback.key next to this script, which git ignores, and is

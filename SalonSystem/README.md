@@ -15,6 +15,7 @@ complaints sent from the website, and a full activity log. English and Arabic.
 | `src/Salon.Contracts` | (shared) | The request/response shapes used by both the API and the desktop program. |
 | `src/Salon.Desktop` | (UI) | The WPF program, `SalonSystem.exe`. It only talks to the API. |
 | `Database/createDatabase.sql` | | Creates the database, tables, constraints and indexes. |
+| `Doc/Users.md` | | The two kinds of user and how their accounts are created. |
 
 ## Deploy on the salon's PC
 
