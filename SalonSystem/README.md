@@ -99,10 +99,14 @@ when the program is started again.
 
 To connect the two, the website and the API must hold the same secret key:
 
-1. Make a key: `powershell -c "[Convert]::ToBase64String([Security.Cryptography.RandomNumberGenerator]::GetBytes(32))"`
+1. Make a key, any long random text. For example in PowerShell:
+   `$b = New-Object byte[] 32; [Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($b); [Convert]::ToBase64String($b)`
+   Save it as one line in a file named `feedback.key` next to `publish.ps1` (git ignores that file).
 2. Website: Cloudflare dashboard > Workers & Pages > `bilalalisalon` > Settings >
    Variables and Secrets > add a **Secret** named `FEEDBACK_KEY` with that key.
-3. Salon PC: put the same key in `Api\appsettings.json` under `Feedback:Key`, and restart the program.
+3. Run `.\publish.ps1`: it writes the key into `publish\Api\appsettings.json` (`Feedback:Key`), so nothing
+   has to be typed on the salon PC. The published folder then contains the key: copy it to the
+   salon PC directly, not through a public link.
 
 The Feedback page says under its title whether the website is connected, and why not if it is not.
 The key is a password: do not commit it to git.

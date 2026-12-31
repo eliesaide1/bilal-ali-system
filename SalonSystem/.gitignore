@@ -7,3 +7,6 @@ publish/
 # Settings of one machine, and the generated secret that signs login tokens.
 appsettings.Local.json
 App_Data/
+
+# The secret shared with the website (see README, Feedback from the website).
+feedback.key
