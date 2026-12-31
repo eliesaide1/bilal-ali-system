@@ -165,7 +165,7 @@ public class FeedbackService(IAppDbContext db, ICurrentUser current, IClock cloc
         return new Feedback
         {
             RemoteId = item.Id!,
-            Kind = string.Equals(item.Kind, "complaint", StringComparison.OrdinalIgnoreCase) ? FeedbackKind.Complaint : FeedbackKind.Feedback,
+            Kind = FeedbackKind.Complaint,   // the website form takes complaints only
             FirstName = firstName,
             LastName = lastName,
             Phone = phone,

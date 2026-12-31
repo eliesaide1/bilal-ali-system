@@ -4,7 +4,6 @@ using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using Salon.Contracts;
 using Salon.Desktop.Services;
-using Salon.Domain;
 
 namespace Salon.Desktop.ViewModels;
 
@@ -178,7 +177,7 @@ public partial class MainViewModel : ObservableObject
         _newestFeedbackId = Math.Max(_newestFeedbackId, summary.NewestId);
         if (!arrived) return;
 
-        Toast.Info(Loc.T(summary.NewestKind == FeedbackKind.Complaint ? "fb_newComplaint" : "fb_newFeedback", summary.NewestName));
+        Toast.Info(Loc.T("fb_newComplaint", summary.NewestName));
         System.Media.SystemSounds.Asterisk.Play();
         if (Current is FeedbackViewModel page) _ = page.LoadAsync();
     }

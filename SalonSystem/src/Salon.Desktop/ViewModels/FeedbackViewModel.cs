@@ -6,15 +6,13 @@ using Salon.Desktop.Services;
 
 namespace Salon.Desktop.ViewModels;
 
-/// <summary>One note or complaint in the list.</summary>
+/// <summary>One complaint in the list.</summary>
 public partial class FeedbackRow(FeedbackDto dto) : ObservableObject
 {
     public int Id { get; } = dto.Id;
     public string Name { get; } = $"{dto.FirstName} {dto.LastName}";
     public string Phone { get; } = dto.Phone;
     public string Message { get; } = dto.Message;
-    public string KindKey { get; } = dto.Kind.ToString();
-    public string KindLabel { get; } = Loc.T("fb_kind_" + dto.Kind);
     public string When { get; } = dto.SubmittedAt.ToString("yyyy-MM-dd HH:mm");
 
     /// <summary>The start of the message, on one line, for the table.</summary>
@@ -47,7 +45,7 @@ public partial class FeedbackRow(FeedbackDto dto) : ObservableObject
     }
 }
 
-/// <summary>Admin only: the notes and complaints clients sent from the website's feedback page.</summary>
+/// <summary>Admin only: the complaints clients sent from the website (the QR code on the counter).</summary>
 public partial class FeedbackViewModel(Action<FeedbackSummaryDto> summaryChanged) : ViewModelBase
 {
     private const int PageSize = 50;

@@ -8,5 +8,5 @@ publish/
 appsettings.Local.json
 App_Data/
 
-# The secret shared with the website (see README, Feedback from the website).
+# The secret shared with the website (see README, Complaints from the website).
 feedback.key

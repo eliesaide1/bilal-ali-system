@@ -82,7 +82,7 @@ public class Loc : INotifyPropertyChanged
         ["nav_reports"] = ("Reports", "التقارير"),
         ["nav_users"] = ("Users", "المستخدمون"),
         ["nav_logs"] = ("Activity log", "سجل النشاط"),
-        ["nav_feedback"] = ("Feedback", "آراء الزبائن"),
+        ["nav_feedback"] = ("Complaints", "الشكاوى"),
         ["nav_manage"] = ("MANAGE", "الإدارة"),
         ["nav_daily"] = ("DAILY WORK", "العمل اليومي"),
 
@@ -195,20 +195,16 @@ public class Loc : INotifyPropertyChanged
         ["role_Admin"] = ("Admin", "مدير"),
         ["role_Staff"] = ("Staff (cashier)", "موظف (أمين صندوق)"),
 
-        // feedback from the website
-        ["fb_kind_Feedback"] = ("Feedback", "رأي"),
-        ["fb_kind_Complaint"] = ("Complaint", "شكوى"),
+        // complaints from the website
         ["fb_received"] = ("Received", "وقت الاستلام"),
-        ["fb_type"] = ("Type", "النوع"),
-        ["fb_message"] = ("Message", "الرسالة"),
+        ["fb_message"] = ("Complaint", "الشكوى"),
         ["fb_unreadOnly"] = ("Unread only", "غير المقروءة فقط"),
-        ["fb_none"] = ("No messages yet.", "لا توجد رسائل بعد."),
-        ["fb_select"] = ("Select a message to read it.", "اختر رسالة لقراءتها."),
+        ["fb_none"] = ("No complaints yet.", "لا توجد شكاوى بعد."),
+        ["fb_select"] = ("Select a complaint to read it.", "اختر شكوى لقراءتها."),
         ["fb_copy"] = ("Copy number", "نسخ الرقم"),
         ["fb_copied"] = ("Copied {0}", "تم نسخ {0}"),
         ["fb_markUnread"] = ("Mark as unread", "تعليم كغير مقروءة"),
         ["fb_readBy"] = ("Read by {0} · {1}", "قرأها {0} · {1}"),
-        ["fb_newFeedback"] = ("New feedback from {0}", "رأي جديد من {0}"),
         ["fb_newComplaint"] = ("New complaint from {0}", "شكوى جديدة من {0}"),
         ["fb_lastChecked"] = ("Connected to the website · last checked at {0}", "متصل بالموقع · آخر تحقق عند {0}"),
         ["fb_waiting"] = ("Connected to the website · first check in progress", "متصل بالموقع · جارٍ التحقق الأول"),

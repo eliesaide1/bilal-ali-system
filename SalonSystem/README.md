@@ -1,8 +1,8 @@
 # Salon System (Windows, .NET 10, SQL Server)
 
 A Windows desktop program (`SalonSystem.exe`) for a salon: reservations, checkout with receipts,
-clients, stylists, services, products with stock, daily and monthly money reports, users, feedback
-and complaints sent from the website, and a full activity log. English and Arabic.
+clients, stylists, services, products with stock, daily and monthly money reports, users,
+complaints sent from the website, and a full activity log. English and Arabic.
 
 ## Projects
 
@@ -56,7 +56,7 @@ when you close the program.
 | `Database:CompatibilityLevel` | `0` for SQL Server 2019 or newer. For an older server set its level: `120` for 2014, `130` for 2016, `140` for 2017. |
 | `Urls` | The address the API listens on. |
 | `Jwt:Key` | Leave empty: a secret is generated once in `Api\App_Data\jwt.key`. |
-| `Feedback:Url`, `Feedback:Key`, `Feedback:PollSeconds` | The website the feedback is collected from. See "Feedback from the website". |
+| `Feedback:Url`, `Feedback:Key`, `Feedback:PollSeconds` | The website the feedback is collected from. See "Complaints from the website". |
 | `RequestLog:MaxBodyLength` | Longest request/response body kept in the log (characters). |
 
 ### More than one PC
@@ -78,17 +78,17 @@ the internet without HTTPS in front of it.
 
 | Role | Can do |
 |---|---|
-| Admin | Everything: the daily and monthly reports, feedback and complaints, users, the activity log, changing stylists, services, products and prices. |
-| Staff (cashier) | Reservations, checkout, clients. Can look at the stylists, services and products lists but not change them, and never sees costs, commissions, reports, feedback or logs. |
+| Admin | Everything: the daily and monthly reports, complaints from the website, users, the activity log, changing stylists, services, products and prices. |
+| Staff (cashier) | Reservations, checkout, clients. Can look at the stylists, services and products lists but not change them, and never sees costs, commissions, reports, complaints or logs. |
 
 The rules are enforced by the API, not only hidden in the screens. Five wrong passwords lock a
 user for 15 minutes. Disabling a user or changing a password ends that user's sessions at once.
 
-## Feedback from the website
+## Complaints from the website
 
-A client scans the "Your feedback" QR code on the counter, which opens
+A client scans the complaints QR code on the counter, which opens
 `https://bilalalisalon.com/feedback`. The form needs a first name, a last name, a phone number and
-a message; without all four nothing is sent. What they send appears on the admin's **Feedback**
+a message; without all four nothing is sent. What they send appears on the admin's **Complaints**
 page, with a counter in the side bar and a notice when something arrives. Staff do not see it.
 
 How it travels: the website keeps the message; the API on the salon's PC asks the website every
@@ -108,7 +108,7 @@ To connect the two, the website and the API must hold the same secret key:
    has to be typed on the salon PC. The published folder then contains the key: copy it to the
    salon PC directly, not through a public link.
 
-The Feedback page says under its title whether the website is connected, and why not if it is not.
+The Complaints page says under its title whether the website is connected, and why not if it is not.
 The key is a password: do not commit it to git.
 
 ## Logging

@@ -69,15 +69,6 @@
                             </DataGridTemplateColumn.CellTemplate>
                         </DataGridTemplateColumn>
                         <DataGridTextColumn Header="{l:Tr fb_received}" Binding="{Binding When}" Width="Auto" ElementStyle="{StaticResource UnreadAware}" />
-                        <DataGridTemplateColumn Header="{l:Tr fb_type}" Width="Auto" MinWidth="104">
-                            <DataGridTemplateColumn.CellTemplate>
-                                <DataTemplate>
-                                    <Border Style="{StaticResource Badge}" Tag="{Binding KindKey}" Margin="6,0">
-                                        <TextBlock Text="{Binding KindLabel}" />
-                                    </Border>
-                                </DataTemplate>
-                            </DataGridTemplateColumn.CellTemplate>
-                        </DataGridTemplateColumn>
                         <DataGridTextColumn Header="{l:Tr client}" Binding="{Binding Name}" Width="*" MinWidth="130" ElementStyle="{StaticResource UnreadAware}" />
                         <DataGridTemplateColumn Header="{l:Tr phone}" Width="Auto" MinWidth="120">
                             <DataGridTemplateColumn.CellTemplate>
@@ -104,11 +95,8 @@
 
                 <DockPanel Visibility="{Binding Selected, Converter={StaticResource HasValueToVis}}">
                     <StackPanel DockPanel.Dock="Top">
-                        <Border Style="{StaticResource Badge}" Tag="{Binding Selected.KindKey}">
-                            <TextBlock Text="{Binding Selected.KindLabel}" />
-                        </Border>
                         <TextBlock Text="{Binding Selected.Name}" FontSize="20" FontWeight="SemiBold" Foreground="{StaticResource TextPrimary}"
-                                   TextWrapping="Wrap" Margin="0,10,0,0" />
+                                   TextWrapping="Wrap" />
                         <DockPanel Margin="0,8,0,0" LastChildFill="False">
                             <TextBlock DockPanel.Dock="Left" Text="{Binding Selected.Phone}" FontSize="17" FlowDirection="LeftToRight" VerticalAlignment="Center"
                                        Foreground="{StaticResource TextPrimary}" />
